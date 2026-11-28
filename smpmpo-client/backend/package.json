@@ -1,0 +1,15 @@
+{
+  "name": "smpmpo-client-backend",
+  "version": "1.0.0",
+  "description": "Presence + skin-override backend for SmpMPO Client Fabric mod",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "smpmpo-client",
+  "version": "${version}",
+  "name": "SmpMPO Client",
+  "description": "In-game texture pack switcher, skin manager, mod manager, and SmpMPO player tags.",
+  "authors": ["mehemedMPO"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mehemedmpo.smpmpoclient.client.SmpmpoClientMod"
+    ]
+  },
+  "mixins": [
+    "smpmpo-client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "fabric-api": "*"
+  }
+}

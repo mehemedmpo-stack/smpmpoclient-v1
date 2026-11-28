@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mehemedmpo.smpmpoclient.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerListHudMixin",
+    "PlayerSkinProviderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
